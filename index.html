@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardStream - Premium Gift Cards & Credit Cards</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>CardStream</h1>
+            </div>
+            <nav class="nav">
+                <a href="#cards" class="nav-link">Cards</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Purchase Premium Cards Instantly</h2>
+                <p class="hero-subtitle">Trust Wallet Payment • Instant Delivery • 24/7 Support</p>
+            </div>
+        </section>
+
+        <section id="cards" class="cards-section">
+            <div class="container">
+                <h2 class="section-title">Available Cards</h2>
+                <div class="cards-grid">
+                    <div class="card-item" data-card="visa">
+                        <div class="card-icon visa-icon">💳</div>
+                        <h3>Visa Card</h3>
+                        <p class="card-description">Accepted worldwide</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="visaAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="amex">
+                        <div class="card-icon amex-icon">💎</div>
+                        <h3>American Express</h3>
+                        <p class="card-description">Premium card services</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="amexAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="apple">
+                        <div class="card-icon apple-icon">🍎</div>
+                        <h3>Apple Card</h3>
+                        <p class="card-description">Exclusive Apple services</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="appleAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="razergold">
+                        <div class="card-icon razer-icon">⚡</div>
+                        <h3>Razer Gold</h3>
+                        <p class="card-description">Gaming & digital content</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="razergoldAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="mastercard">
+                        <div class="card-icon mastercard-icon">💳</div>
+                        <h3>Mastercard</h3>
+                        <p class="card-description">Accepted worldwide</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="mastercardAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="amazon">
+                        <div class="card-icon amazon-icon">📦</div>
+                        <h3>Amazon Gift Card</h3>
+                        <p class="card-description">Shop on Amazon.com</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="amazonAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="playstation">
+                        <div class="card-icon playstation-icon">🎮</div>
+                        <h3>PlayStation Gift Card</h3>
+                        <p class="card-description">PSN games & content</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="playstationAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="roblox">
+                        <div class="card-icon roblox-icon">🎲</div>
+                        <h3>Roblox Gift Card</h3>
+                        <p class="card-description">Robux & premium</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="robloxAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="steam">
+                        <div class="card-icon steam-icon">🎮</div>
+                        <h3>Steam Gift Card</h3>
+                        <p class="card-description">Games & software</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="steamAmount">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="card-item" data-card="vanilla">
+                        <div class="card-icon vanilla-icon">🎁</div>
+                        <h3>Vanilla Gift Card</h3>
+                        <p class="card-description">Use anywhere</p>
+                        <div class="card-price">
+                            <span class="card-amount" id="vanillaAmount">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <h2 class="section-title">Select Your Card & Amount</h2>
+                <div class="purchase-container">
+                    <div class="selected-card-display" id="selectedCardDisplay">
+                        <p class="placeholder-text">Select a card above to continue</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="cardType">Card Type:</label>
+                        <select id="cardType" class="form-control" disabled>
+                            <option value="">Select a card type</option>
+                            <option value="visa">Visa Card</option>
+                            <option value="amex">American Express</option>
+                            <option value="apple">Apple Card</option>
+                            <option value="razergold">Razer Gold</option>
+                            <option value="mastercard">Mastercard</option>
+                            <option value="amazon">Amazon Gift Card</option>
+                            <option value="playstation">PlayStation Gift Card</option>
+                            <option value="roblox">Roblox Gift Card</option>
+                            <option value="steam">Steam Gift Card</option>
+                            <option value="vanilla">Vanilla Gift Card</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="amount">Amount ($):</label>
+                        <input type="number" id="amount" class="form-control" min="10" step="1" placeholder="Minimum $10" disabled>
+                        <small class="form-hint">Minimum purchase: $10</small>
+                    </div>
+                    <div class="price-display">
+                        <div class="price-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="price-row total">
+                            <span>Total:</span>
+                            <span id="total">$0.00</span>
+                        </div>
+                    </div>
+                    <button id="purchaseBtn" class="btn-purchase" disabled>
+                        Proceed to Payment with Trust Wallet
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="payment-section" id="paymentSection" style="display: none;">
+            <div class="container">
+                <h2 class="section-title">Trust Wallet Payment</h2>
+                <div class="payment-container">
+                    <div class="payment-info">
+                        <h3>Payment Details</h3>
+                        <div class="payment-details">
+                            <div class="detail-row">
+                                <span>Card Type:</span>
+                                <span id="paymentCardType">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span>Amount:</span>
+                                <span id="paymentAmount">$0.00</span>
+                            </div>
+                            <div class="detail-row">
+                                <span>Network:</span>
+                                <span>BSC (BEP20)</span>
+                            </div>
+                        </div>
+                        <div class="trust-wallet-address">
+                            <label>Send payment to this Trust Wallet address:</label>
+                            <div class="address-box">
+                                <code id="walletAddress">0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb</code>
+                                <button class="btn-copy" id="copyBtn">Copy</button>
+                            </div>
+                            <p class="payment-note">⚠️ Please send the exact amount shown above. Payment verification may take 5-10 minutes.</p>
+                        </div>
+                        <button class="btn-confirm" id="confirmBtn">I've Sent the Payment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Need Help? Contact Us</h2>
+                <div class="contact-container">
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Telegram Support</h3>
+                        <p>Get instant support via Telegram</p>
+                        <a href="https://t.me/cardstream" target="_blank" class="btn-telegram" id="telegramLink">
+                            Contact on Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CardStream. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
